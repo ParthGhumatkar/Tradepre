@@ -1,0 +1,48 @@
+# Secrets and credentials — never commit
+.env
+.env.local
+.env.*.local
+token_cache.json
+user_api_keys.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Project data and artifacts (regenerate locally)
+data/
+models/
+logs/
+outputs/
+
+# User-specific runtime state
+watchlist.json
+user_settings.json
+stocks.json
+
+# Large or generated assets (optional local only)
+*.pkl
+*.csv
+*.log
+*.jsonl
